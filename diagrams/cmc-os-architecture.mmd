@@ -1,0 +1,19 @@
+flowchart TD
+    A[User goal / vague request] --> B[Intake & clarification]
+    B --> C[Design note]
+    C --> D[Pipeline / Kanban work items]
+    D --> E[Agent & tool routing]
+    E --> F1[Hermes Agent roles]
+    E --> F2[Codex CLI]
+    E --> F3[Local models]
+    E --> F4[MCP tools]
+    F1 --> G[Test gates]
+    F2 --> G
+    F3 --> G
+    F4 --> G
+    G --> H[Audit / review gate]
+    H --> I{Risk or ambiguity?}
+    I -->|Yes| J[Human escalation]
+    I -->|No| K[Report / output]
+    J --> K
+    K --> L[Memory / trace / future context]
